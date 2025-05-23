@@ -60,12 +60,12 @@ You also don't have to sit on unused machinery and equipment for months. It occu
 
 **Tips Before Enrolling in an Equipment Auction**
 
-●	Inspect the Equipment: Carefully read descriptions and image labels. Ask to see the item in hand.
+●	**Inspect the Equipment:** Carefully read descriptions and image labels. Ask to see the item in hand.
 
-●	Determine a Budget: Determine how much money you want to spend in advance before the auction begins.
+●	**Determine a Budget:** Determine how much money you want to spend in advance before the auction begins.
 
-●	Be Conscious of the Charges: Some auctions may have a buyer's fee or handling charges.
+●	**Be Conscious of the Charges:** Some auctions may have a buyer's fee or handling charges.
 
-●	Know the Terms: Understand payment terms and what pick-up or delivery is included.
+●	**Know the Terms:** Understand payment terms and what pick-up or delivery is included.
 
 Planning ahead makes the auction simple and minimises surprise.
