@@ -20,6 +20,6 @@ You must know how to pay and when to pay in order to comprehend how the auction 
 
 You should be aware that purchasing a firearm for collectors will differ from purchasing a firearm that is not collectible. You should still look at the prices of comparable firearms at other auctions, even though the price will definitely be greater. You will likely be up against serious collectors who will not allow a modest sum of money to prevent them from buying the pistol. The easiest way to win a bid for a collector's pistol is to be prepared to pay the whole amount right after **[Online Gun Auctions](https://www.auctionbymayo.com/page/firearms-auctions)**.
 
-Conclusion
+**Conclusion**
 
 You will have a higher chance of success if you are more informed before purchasing a pistol at auction. To learn more about choosing and purchasing a firearm, get in touch with the professionals right now. We may be reached via phone. Remember to have a look at what we have up for sale in our next auctions.
