@@ -1,12 +1,16 @@
-> > __****Police firearm auctions aren’t your average gun sale. From retired service weapons to seized items, these auctions offer buyers a chance to own firearms with history; legally and responsibly. This article explains how they work, who can buy, and what to expect when the gavel drops.****__
+> __****Police firearm auctions aren’t your average gun sale. From retired service weapons to seized items, these auctions offer buyers a chance to own firearms with history; legally and responsibly. This article explains how they work, who can buy, and what to expect when the gavel drops.****__
+
 
 ![](https://assets.marknetalliance.com/projects/76865/photos/400x300/img_1750193764533740455.jpg)
+
 
 Not every firearm starts its life on a store shelf. Some come from evidence rooms. Some are seized. Some are retired from duty. When police departments clear out old stock or handle firearms no longer needed, they often turn to one place to move them along: an auction.
 
 Police firearm auctions are not like a regular trip to the gun shop. There is history here. There are rules. There are surprises. And if you know how to look, solid deals are waiting. Here is what happens at a [Police Firearm Auction](https://www.auctionbymayo.com/auction/police-supply-liquidation---firearms--ammunition-38113/details) and why it draws collectors, hunters, dealers, and curious folks from all over.
 
+
 ![](https://assets.marknetalliance.com/projects/38113/photos/img_1526779087995527752.jpg)
+
 
 ****What Is A Police Firearm Auction?****
 
