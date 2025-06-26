@@ -33,7 +33,7 @@ The list can be long and surprising.
 
 ●	**Odd Finds**: Sometimes rare or vintage pieces turn up that were part of evidence or held in storage for decades.
 
-Each gun is listed with details like make, model, condition, and any visible wear. Good Police Gun Auctions provide photos and full descriptions.
+Each gun is listed with details like make, model, condition, and any visible wear. Good [Police Gun Auctions](https://www.auctionbymayo.com/auction/police-supply-liquidation---firearms--ammunition-38113/details) provide photos and full descriptions.
 
 ****What Buyers Should Watch For****
 
