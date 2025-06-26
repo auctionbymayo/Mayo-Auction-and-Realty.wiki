@@ -25,13 +25,13 @@ Buyers usually must be of legal age, pass all required background checks, and, i
 
 The list can be long and surprising.
 
-●	Duty Pistols: used by officers in daily work are often well-maintained and still reliable.
+●	**Duty Pistols**: used by officers in daily work are often well-maintained and still reliable.
 
-●	Shotguns: Used in police vehicles or for training, some might show wear but still function fine.
+●	**Shotguns**: Used in police vehicles or for training, some might show wear but still function fine.
 
-●	Rifles: Some departments use patrol rifles for special units. These can be valuable to collectors.
+●	**Rifles**: Some departments use patrol rifles for special units. These can be valuable to collectors.
 
-●	Odd Finds: Sometimes rare or vintage pieces turn up that were part of evidence or held in storage for decades.
+●	**Odd Finds**: Sometimes rare or vintage pieces turn up that were part of evidence or held in storage for decades.
 
 Each gun is listed with details like make, model, condition, and any visible wear. Good Police Gun Auctions provide photos and full descriptions.
 
