@@ -1,4 +1,4 @@
-_****Online auctions today** offer a fast, exciting, and convenient way to shop for rare and useful items. With events like **Upcoming Auctions in Missouri This Weekend**, buyers get access to local treasures, estate items, and unbeatable deals all from the comfort of their homes.**_
+> _**Online auctions today offer a fast, exciting, and convenient way to shop for rare and useful items. With events like Upcoming Auctions in Missouri This Weekend, buyers get access to local treasures, estate items, and unbeatable deals all from the comfort of their homes.**_
 
 ![](https://assets.marknetalliance.com/projects/39615/photos/400x300/img_1741204125901625446.jpg)
 
