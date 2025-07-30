@@ -1,7 +1,5 @@
 <p><strong><em>Olathe auctions are not a car-selling place; it is a community, it is a place where all cool cars can be found, it is a place of trust. The liveliness of the day of the auction to the status of the cars offered is all set up to give a satisfying experience. If you are willing to learn how to make smarter vehicle shopping, Olathe vehicle auctions are the place you just can visit again and again.</em></strong></p>
 <p>&nbsp;</p>
-![](https://assets.marknetalliance.com/accounts/17/wysiwyg/2025-03/img_1742911311193421769.png)
-<p>&nbsp;</p>
 <p>In Olathe, more vehicle enthusiasts and smart shoppers are learning to enjoy a vibrant and rewarding experience of finding the next vehicle, the <a href="https://www.auctionbymayo.com/"><strong>Olathe Auction</strong></a>. It is an inclusive environment in which the fun of bidding is mixed with the availability of quality vehicles, all given in a very well-managed and stimulating atmosphere. Music value and action are incomparable at every auction, whether you are a first-time visitor or a veteran eBay bidder. Whether it is a classic or a modern run-of-the-mill, there is a feeling of opportunity every time a bid is offered.</p>
 <p>&nbsp;</p>
 <p><strong>A New Tool to Investigate Cars</strong></p>
